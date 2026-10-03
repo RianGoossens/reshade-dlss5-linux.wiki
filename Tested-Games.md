@@ -41,10 +41,10 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
   on a D3D12 game's own device, so force the game's D3D11 renderer with the launch option `-dx11`.
   The bridge then uses its separate D3D12 device, as in the other D3D11 games.
 - ReShade can stay as `dxgi.dll`; it hooks D3D11 through DXGI.
-- Turn **FSR 2 off** and keep the resolution scale at 100%. With an upscaler on, the game renders
-  depth into only part of the depth buffer and the bridge's inputs no longer line up.
+- FSR 2 can stay on in D3D11 mode.
 - Unreal Engine uses reversed depth: set `RESHADE_DEPTH_INPUT_IS_REVERSED=1`.
-- In Generic Depth, select the screen-sized depth buffer, not the 4096x4096 shadow map.
+- In Generic Depth, select the depth buffer with the **most vertices**. Two screen-sized buffers
+  can show the same draw calls; the vertex count tells them apart. Never the 4096x4096 shadow map.
 
 ## Tips
 
