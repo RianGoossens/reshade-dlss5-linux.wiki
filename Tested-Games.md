@@ -5,15 +5,12 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 - **Native**: a D3D12 game with its own DLSS. Only this add-on is needed.
 - **Standalone**: a D3D12 or D3D11 game without DLSS. This add-on plus iMMERSE Launchpad and
   ReShade's depth; no bridge. See the README's *Games without DLSS 5 support* section.
-- **Bridge (substitute)**: a game without DLSS, through [dlss5-bridge](https://github.com/NIGos/dlss5-bridge)
-  with `synth=1`, motion vectors from iMMERSE Launchpad (`ofa_grid=0`) and ReShade's depth. See the
-  README's *Games without DLSS 5 support* section.
 
 | Game | API | Route | Version | Tested on |
 |---|---|---|---|---|
 | High on Life | D3D12 | Native | v0.3.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
-| Dark Souls Remastered | D3D11 | Bridge (substitute) | v0.3.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
-| Devil May Cry HD Collection | D3D11 | Bridge (substitute) | v0.3.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Dark Souls Remastered | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Scrap Mechanic | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 
@@ -27,15 +24,13 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 
 ### Dark Souls Remastered
 
-- ReShade as `d3d11.dll`, with dlss5-bridge 1.4.12 (`synth=1`, `ofa_grid=0`, `unwrap=0`).
-- Needs an `nvngx_dlss.dll` (3.1.13 or newer) copied in from another game.
+- ReShade as `d3d11.dll`. No bridge and no `nvngx_dlss.dll`.
 - *Encoding → Auto* resolves to sRGB.
 
 ### Devil May Cry HD Collection
 
-- Same setup as Dark Souls Remastered. One install covers DMC 1, 2 and 3, which share a folder.
-- ReShade's **Performance Mode** and **Skip Loading Disabled Effects** must be off, or the bridge
-  reports no depth buffer.
+- ReShade as `d3d11.dll`. One install covers DMC 1, 2 and 3, which share a folder.
+- ReShade's **Performance Mode** and **Skip Loading Disabled Effects** must be off.
 - In Generic Depth, select the 1920x1080 depth buffer (the game's render resolution).
 
 ### Dead Island 2
