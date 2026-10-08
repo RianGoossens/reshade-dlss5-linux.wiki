@@ -3,7 +3,7 @@
 Games confirmed working with reshade-dlss5-linux. Each one lists the route it takes:
 
 - **Native**: a D3D12 game with its own DLSS. Only this add-on is needed.
-- **Standalone**: a D3D12 or D3D11 game without DLSS. This add-on plus iMMERSE Launchpad and
+- **Standalone**: a D3D12, D3D11 or Vulkan game without DLSS. This add-on plus iMMERSE Launchpad and
   ReShade's depth; no bridge. See the README's *Games without DLSS 5 support* section.
 
 | Game | API | Route | Version | Tested on |
@@ -13,6 +13,7 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 | Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Scrap Mechanic | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Detroit: Become Human | Vulkan | Standalone | v0.6.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 
 ## Notes per game
 
@@ -50,6 +51,17 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
   `d3dcompiler_47.dll`.
 - No bridge and no `nvngx_dlss.dll`.
 - Pass Count 4 at 2560x1600 works on a 12 GB GPU.
+
+### Detroit: Become Human
+
+- ReShade as a Vulkan layer, set up as in the README's *Vulkan games under Proton*: a native
+  `vulkan-1.dll` beside `DetroitBecomeHuman.exe`, launch options `WINEDLLOVERRIDES="vulkan-1=n" %command%`,
+  and `ReShade64.json` registered under `HKLM\Software\Khronos\Vulkan\ImplicitLayers` in the
+  prefix (app id 1222140).
+- No bridge and no `nvngx_dlss.dll`.
+- Set `RESHADE_DEPTH_INPUT_IS_REVERSED=1` and `RESHADE_DEPTH_INPUT_IS_UPSIDE_DOWN=1`.
+- Lowering the game's resolution keeps working: the smaller depth buffer is scaled up to the
+  screen.
 
 ## Tips
 
