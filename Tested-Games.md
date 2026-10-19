@@ -8,7 +8,8 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 
 | Game | API | Route | Version | Tested on |
 |---|---|---|---|---|
-| High on Life | D3D12 | Native | v0.3.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| High on Life | D3D12 | Native | main (after v0.9.0) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Control | D3D12 | Native | main (after v0.9.0) | RTX 4090 · Proton (reported by @Endebert) |
 | Dark Souls Remastered | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
@@ -22,6 +23,16 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 - Install beside the game executable in `Oregon/Binaries/Win64/`, with ReShade as `dxgi.dll`.
 - Turn DLSS on in the game's settings.
 - *Encoding → Auto* resolves to Linear BT.709.
+- Both *Model resolution* settings work, and switching between them live. The game renders a
+  1114x627 region inside a 1116x628 DLSS input (dynamic resolution); *Render* handles that.
+
+### Control
+
+- Reported by @Endebert (RTX 4090, Proton), both *Model resolution* settings. *Render* measured
+  87 FPS against 74 FPS with *Full* at 2560x1440 (120 FPS with the pass off).
+- The DLSS input texture isn't flagged for writing; *Render* writes it anyway under Proton and
+  logs a warning, which is expected.
+
 
 ### Dark Souls Remastered
 
