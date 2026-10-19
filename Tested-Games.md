@@ -15,7 +15,7 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 | Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Scrap Mechanic | D3D11 | Standalone | v0.5.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
-| Detroit: Become Human | Vulkan | Standalone | v0.9.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Detroit: Become Human | Vulkan | Standalone | v0.10.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 
 ## Notes per game
 
