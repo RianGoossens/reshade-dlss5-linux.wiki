@@ -13,7 +13,7 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 | Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Scrap Mechanic | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
-| Detroit: Become Human | Vulkan | Standalone | v0.7.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Detroit: Become Human | Vulkan | Standalone | v0.9.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 
 ## Notes per game
 
@@ -61,8 +61,9 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 - No bridge and no `nvngx_dlss.dll`.
 - Set `RESHADE_DEPTH_INPUT_IS_REVERSED=1` and `RESHADE_DEPTH_INPUT_IS_UPSIDE_DOWN=1`.
 - The game always draws at the desktop's resolution; its resolution setting only changes the
-  scene's. From v0.7.0 the model runs at the scene's resolution, so lowering the setting (e.g. to
-  2560x1440 on a 4K screen) is a real performance gain while the UI stays sharp. Don't use
+  scene's. Set **Model resolution → Render** (v0.9.0) and the model runs at the scene's
+  resolution, so lowering the setting (e.g. to 2560x1440 on a 4K screen) is a real performance
+  gain while the UI stays sharp. *Full* runs it on the whole 4K frame. Don't use
   gamescope to force a lower resolution: on KDE Wayland with NVIDIA it crashed the desktop.
 
 ## Tips
