@@ -8,9 +8,9 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 
 | Game | API | Route | Version | Tested on |
 |---|---|---|---|---|
-| High on Life | D3D12 | Native | main (after v0.9.0) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
-| Control | D3D12 | Native | main (after v0.9.0) | RTX 4090 · Proton (reported by @Endebert) |
-| Elden Ring | D3D12 | not reported | main (after v0.9.0) | RTX 4090 · Proton (reported by @Endebert) |
+| High on Life | D3D12 | Native | v0.10.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Control | D3D12 | Native | v0.10.0 | RTX 4090 · Proton (reported by @Endebert) |
+| Elden Ring | D3D12 | not reported | v0.10.0 | RTX 4090 · Proton (reported by @Endebert) |
 | Dark Souls Remastered | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Devil May Cry HD Collection | D3D11 | Standalone | v0.5.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
