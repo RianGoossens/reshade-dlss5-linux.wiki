@@ -3,6 +3,8 @@
 Games confirmed working with reshade-dlss5-linux. Each one lists the route it takes:
 
 - **Native**: a D3D12 game with its own DLSS. Only this add-on is needed.
+- **FSR3**: a D3D12 game using AMD FSR 3.1 or newer. Only this add-on is needed: depth and
+  motion vectors come from the game's FSR call.
 - **Standalone**: a D3D12, D3D11 or Vulkan game without DLSS. This add-on plus iMMERSE Launchpad and
   ReShade's depth; no bridge. See the README's *Games without DLSS 5 support* section.
 
@@ -16,6 +18,8 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 | Dead Island 2 | D3D12 | Standalone | v0.4.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Scrap Mechanic | D3D11 | Standalone | v0.5.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Detroit: Become Human | Vulkan | Standalone | v0.10.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Windrose | D3D12 | Native DLSS / FSR3 | v0.11.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
+| Civilization VII | D3D12 | FSR3 | v0.11.0 | [@Endebert](https://github.com/Endebert) | RTX 4090 · Proton |
 
 ## Notes per game
 
@@ -34,6 +38,12 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 - The DLSS input texture isn't flagged for writing; *Render* writes it anyway under Proton and
   logs a warning, which is expected.
 
+
+### Windrose
+
+- Works with both upscalers: switching between DLSS and FSR3 in-game switches the source, each
+  with its own motion vectors.
+- Launch options: `PROTON_FORCE_NVAPI=1 WINEDLLOVERRIDES="dxgi=n,b" %command%`.
 
 ### Dark Souls Remastered
 
