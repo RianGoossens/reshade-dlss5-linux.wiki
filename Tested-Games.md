@@ -20,6 +20,7 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 | Detroit: Become Human | Vulkan | Standalone | v0.10.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Windrose | D3D12 | Native DLSS / FSR3 | v0.11.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 | Civilization VII | D3D12 | FSR3 | v0.11.0 | [@Endebert](https://github.com/Endebert) | RTX 4090 · Proton |
+| Schedule I | D3D11 | Standalone | v0.11.0 | [@RianGoossens](https://github.com/RianGoossens) | RTX 5070 Ti Laptop · CachyOS · proton-cachyos-slr |
 
 ## Notes per game
 
@@ -44,6 +45,14 @@ Games confirmed working with reshade-dlss5-linux. Each one lists the route it ta
 - Works with both upscalers: switching between DLSS and FSR3 in-game switches the source, each
   with its own motion vectors.
 - Launch options: `PROTON_FORCE_NVAPI=1 WINEDLLOVERRIDES="dxgi=n,b" %command%`.
+
+### Schedule I
+
+- ReShade as `dxgi.dll`, launch options `PROTON_FORCE_NVAPI=1 WINEDLLOVERRIDES="dxgi=n,b" %command%`,
+  plus iMMERSE Launchpad.
+- In Generic Depth, select the screen-sized depth buffer manually: automatic selection can pick
+  the 2048x2048 shadow map.
+- Depth is not reversed; the default depth settings work.
 
 ### Dark Souls Remastered
 
